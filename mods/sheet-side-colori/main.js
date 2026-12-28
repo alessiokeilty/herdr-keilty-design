@@ -1,3 +1,4 @@
+// Modificato per Herdr Keilty Design (2026). Originale: herdr-app di Herdr, Inc., licenza Apache 2.0.
 import { View, div, image } from "gpui-kit";
 import { h_flex, v_flex, ScrollHandle } from "gpui-base";
 import { agents, checking, keys, layout, openOverlay, props, run, spaces, theme, updates, window } from "herdr";
