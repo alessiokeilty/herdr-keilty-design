@@ -15,6 +15,7 @@ done
 [ -e "$APP/layouts/reparti.json" ] && mv "$APP/layouts/reparti.json" "$COPIA/reparti.json"
 cp "$QUI/layouts/reparti.json" "$APP/layouts/reparti.json"
 cp "$QUI/config/elenco.py" "$DATI/elenco.py"
+cp "$QUI/config/microfono.py" "$DATI/microfono.py"
 [ -e "$DATI/reparti.json" ] || cp "$QUI/config/reparti.esempio.json" "$DATI/reparti.json"
 [ -e "$DATI/icone.json" ] || cp "$QUI/config/icone.esempio.json" "$DATI/icone.json"
 if [ -e "$APP/keys.json" ]; then
