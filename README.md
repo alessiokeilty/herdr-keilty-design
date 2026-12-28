@@ -48,6 +48,23 @@ Lo script non cancella niente: quello che sostituisce finisce in una cartella `p
   `mods/sheet-side-colori/menus.js`.
 - Con il plugin Arturo metti `USE_ARTURO = true` in `mods/sheet-side-colori/spaces.js`.
 
+## Dettare quando Claude gira su un server
+Claude Code registra dal microfono della macchina dove gira. Se è un server Linux raggiunto in ssh, la barra
+spaziatrice non sente la tua voce. `microfono.py` la porta dal Mac al server:
+
+    python3 ~/.config/herdr-reparti/microfono.py accendi NOME-DEL-SERVER
+    python3 ~/.config/herdr-reparti/microfono.py stato
+    python3 ~/.config/herdr-reparti/microfono.py spegni
+
+- **Sul Mac**: `brew install ffmpeg`, l'accesso al server in ssh con la chiave (senza password) e il permesso
+  Microfono per l'app da cui accendi il ponte.
+- **Sul server**: PipeWire o PulseAudio (Ubuntu Desktop li ha già), `python3` e `sudo apt install pulseaudio-utils`.
+- **In Claude Code sul server**: `/voice tap`, poi un tocco sulla barra per parlare e uno per inviare. Tenere premuta
+  la barra può fermarsi a metà frase, se la rete ritarda i tasti.
+- Il microfono del Mac si apre solo mentre un programma sul server registra. **A ponte acceso vale per qualunque
+  programma del server**, quindi accendilo solo verso un server tuo e spegnilo quando non ti serve.
+- Finché è acceso, il microfono predefinito del server è la voce del Mac. Da spento torna quello di prima.
+
 ## Tornare indietro
 In Herdr scegli di nuovo il layout `main`.
 
