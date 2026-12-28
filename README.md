@@ -25,5 +25,7 @@ Lo script non cancella niente: quello che sostituisce finisce in una cartella `p
 ## Tornare indietro
 In Herdr scegli di nuovo il layout `main`.
 
-## Nota
-Le cartelle in `mods/` sono copie modificate di componenti dell'app Herdr, che resta dei suoi autori.
+## Licenza
+Le cartelle in `mods/` e il layout derivano dall'app [Herdr](https://github.com/herdrdev/herdr-app), di Herdr, Inc.,
+distribuita con licenza Apache 2.0 (file `LICENSE`), e sono state modificate. Questo progetto non è ufficiale
+e non è collegato a Herdr, Inc.
